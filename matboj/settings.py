@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'crispy_forms',
+    'crispy_bootstrap4',
     'competition.apps.CompetitionConfig',
 ]
 
@@ -113,9 +114,11 @@ TIME_ZONE = 'Europe/Bratislava'
 
 USE_I18N = True
 
-USE_L10N = True
 
 USE_TZ = True
+
+# Preserve existing primary keys when upgrading from Django 3.1.
+DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'
 
 
 # Static files (CSS, JavaScript, Images)

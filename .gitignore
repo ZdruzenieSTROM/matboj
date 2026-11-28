@@ -6,3 +6,4 @@ venv
 static
 run.sh
 .vscode
+.venv/
